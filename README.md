@@ -10,7 +10,9 @@ A simple web app for recording the attendance of outsourcing (OS) employees by t
   <img width="569" height="386" alt="Cuplikan layar 2026-12-07 221819" src="https://github.com/user-attachments/assets/00983d68-0004-4406-baf6-b4f438b13295" />
 
 - **Clock in and clock out**: select an employee from the list, then press the attendance button. The date and time are recorded automatically from the device.
-  <img width="386" height="390" alt="Cuplikan layar 2026-12-07 221836" src="https://github.com/user-attachments/assets/9ea96adc-0038-4594-93c7-e6b4c27858f4" />  
+<img width="386" height="390" alt="Cuplikan layar 2026-12-07 221836" src="https://github.com/user-attachments/assets/fb318ecd-14fb-4883-a515-3bccf64ecd5e" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-12-07 141333" src="https://github.com/user-attachments/assets/4f5788d1-fcf8-41cf-8afb-e6ac1b5d2507" />
+
 
 - **Attendance validation**:
   - Clocking in more than once on the same day is blocked.
