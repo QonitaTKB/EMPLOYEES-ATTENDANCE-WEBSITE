@@ -17,8 +17,10 @@ A simple web app for recording the attendance of outsourcing (OS) employees by t
 - **Attendance validation**:
   - Clocking in more than once on the same day is blocked.
   - Clocking out more than once on the same day is blocked.
+<img width="381" height="474" alt="Cuplikan layar 2026-12-07 221909" src="https://github.com/user-attachments/assets/c562a8b5-ad23-41f2-8e63-ad2f1401e910" />
+
   - Clocking out before clocking in is rejected.
-<img width="381" height="474" alt="Cuplikan layar 2026-12-07 221909" src="https://github.com/user-attachments/assets/f6782aae-b4e4-4f81-95f5-f712a4886ec5" /><img width="375" height="436" alt="Cuplikan layar 2026-12-07 222728" src="https://github.com/user-attachments/assets/ce40b96c-e53d-4196-a7e1-8d676d2dcb88" />
+<img width="375" height="436" alt="Cuplikan layar 2026-12-07 222728" src="https://github.com/user-attachments/assets/ce40b96c-e53d-4196-a7e1-8d676d2dcb88" />
 
 
 - **History and summary**: shows name, site, date, clock-in time, and clock-out time, with filters by date and site plus a summary of record counts.
