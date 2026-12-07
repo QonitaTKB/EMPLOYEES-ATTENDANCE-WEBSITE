@@ -32,8 +32,7 @@ absensi-os/
 ├── index.html      # Page structure
 ├── style.css       # Styling and responsive layout
 ├── script.js       # Attendance logic, validation, and filters
-├── README.md       # English documentation
-└── README.id.md    # Indonesian documentation
+└── README.md       # English documentation
 ```
 
 ## Getting Started
