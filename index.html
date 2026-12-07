@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Absensi Karyawan OS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Absensi Karyawan Outsourcing</h1><p>Pencatatan kehadiran berdasarkan site penempatan</p></header>
+<main>
+<section class="card">
+  <h2>Absen Hari Ini</h2>
+  <div class="clock" id="clock">--:--:--</div>
+  <div class="date" id="today"></div>
+  <div style="margin-top:14px">
+    <label for="emp">Pilih karyawan</label>
+    <select id="emp"></select>
+  </div>
+  <div class="info" id="status"></div>
+  <div class="btns">
+    <button class="in" id="bIn" type="button">Absen Masuk</button>
+    <button class="out" id="bOut" type="button">Absen Pulang</button>
+  </div>
+  <div class="msg" id="msg" role="status"></div>
+</section>
+
+<section class="card">
+  <h2>Data Karyawan</h2>
+  <div class="wrap"><table style="min-width:360px"><thead><tr><th>ID</th><th>Nama Lengkap</th><th>Site</th></tr></thead><tbody id="empTable"></tbody></table></div>
+</section>
+
+<section class="card wide">
+  <h2>Riwayat dan Rekap Absensi</h2>
+  <div class="ft">
+    <div><label for="fDate">Tanggal</label><input type="date" id="fDate"></div>
+    <div><label for="fSite">Site</label><select id="fSite"></select></div>
+    <button class="ghost" id="bReset" type="button">Reset Filter</button>
+  </div>
+  <div class="sum" style="margin-top:14px">
+    <div><b id="sTot">0</b><span>Total Data</span></div>
+    <div><b id="sIn">0</b><span>Sudah Masuk</span></div>
+    <div><b id="sOut">0</b><span>Sudah Pulang</span></div>
+  </div>
+  <div class="wrap"><table><thead><tr><th>Nama</th><th>Site</th><th>Tanggal</th><th>Jam Masuk</th><th>Jam Pulang</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div>
+  <div style="margin-top:12px"><button class="ghost" id="bClear" type="button">Hapus Semua Riwayat</button></div>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
