@@ -29,6 +29,9 @@ A simple web app for recording the attendance of outsourcing (OS) employees by t
 
 - **Responsive layout**: works on both desktop and mobile, with light and dark mode support.
 - **Local storage**: attendance data is saved in the browser's `localStorage`, so it persists after a page reload.
+## Demo Video
+
+https://github.com/user-attachments/assets/59b15bac-9d10-48f1-8da3-253661ece0e7
 
 ## Tech Stack
 
