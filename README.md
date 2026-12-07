@@ -1,4 +1,4 @@
-<img width="944" height="554" alt="Cuplikan layar 2026-12-07 222859" src="https://github.com/user-attachments/assets/63f12663-9f02-49f8-9e77-e45ad4884fc1" /># Outsourcing Employee Attendance
+# Outsourcing Employee Attendance
 
 A simple web app for recording the attendance of outsourcing (OS) employees by their placement site. Built with plain HTML, CSS, and JavaScript, with no frameworks or backend, so it runs directly in the browser.
 
@@ -16,7 +16,7 @@ A simple web app for recording the attendance of outsourcing (OS) employees by t
   - Clocking in more than once on the same day is blocked.
   - Clocking out more than once on the same day is blocked.
   - Clocking out before clocking in is rejected.
-<img width="381" height="474" alt="Cuplikan layar 2026-12-07 221909" src="https://github.com/user-attachments/assets/f6782aae-b4e4-4f81-95f5-f712a4886ec5" />  <img width="375" height="436" alt="Cuplikan layar 2026-12-07 222728" src="https://github.com/user-attachments/assets/ce40b96c-e53d-4196-a7e1-8d676d2dcb88" />
+<img width="381" height="474" alt="Cuplikan layar 2026-12-07 221909" src="https://github.com/user-attachments/assets/f6782aae-b4e4-4f81-95f5-f712a4886ec5" /><img width="375" height="436" alt="Cuplikan layar 2026-12-07 222728" src="https://github.com/user-attachments/assets/ce40b96c-e53d-4196-a7e1-8d676d2dcb88" />
 
 
 - **History and summary**: shows name, site, date, clock-in time, and clock-out time, with filters by date and site plus a summary of record counts.
