@@ -2,7 +2,7 @@
 
 A simple web app for recording the attendance of outsourcing (OS) employees by their placement site. Built with plain HTML, CSS, and JavaScript, with no frameworks or backend, so it runs directly in the browser.
 
-> The app interface is in Indonesian. An Indonesian version of this README is available in [README.id.md](README.id.md).
+
 
 ## Features
 
