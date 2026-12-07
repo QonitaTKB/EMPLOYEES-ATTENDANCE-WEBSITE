@@ -1,4 +1,4 @@
-# Outsourcing Employee Attendance
+<img width="944" height="554" alt="Cuplikan layar 2026-12-07 222859" src="https://github.com/user-attachments/assets/63f12663-9f02-49f8-9e77-e45ad4884fc1" /># Outsourcing Employee Attendance
 
 A simple web app for recording the attendance of outsourcing (OS) employees by their placement site. Built with plain HTML, CSS, and JavaScript, with no frameworks or backend, so it runs directly in the browser.
 
@@ -7,12 +7,22 @@ A simple web app for recording the attendance of outsourcing (OS) employees by t
 ## Features
 
 - **Employee data**: ID, full name, and placement site (6 fictitious employees across 2 sites).
+  <img width="569" height="386" alt="Cuplikan layar 2026-12-07 221819" src="https://github.com/user-attachments/assets/00983d68-0004-4406-baf6-b4f438b13295" />
+
 - **Clock in and clock out**: select an employee from the list, then press the attendance button. The date and time are recorded automatically from the device.
+  <img width="386" height="390" alt="Cuplikan layar 2026-12-07 221836" src="https://github.com/user-attachments/assets/9ea96adc-0038-4594-93c7-e6b4c27858f4" />  
+
 - **Attendance validation**:
   - Clocking in more than once on the same day is blocked.
   - Clocking out more than once on the same day is blocked.
   - Clocking out before clocking in is rejected.
+<img width="381" height="474" alt="Cuplikan layar 2026-12-07 221909" src="https://github.com/user-attachments/assets/f6782aae-b4e4-4f81-95f5-f712a4886ec5" />  <img width="375" height="436" alt="Cuplikan layar 2026-12-07 222728" src="https://github.com/user-attachments/assets/ce40b96c-e53d-4196-a7e1-8d676d2dcb88" />
+
+
 - **History and summary**: shows name, site, date, clock-in time, and clock-out time, with filters by date and site plus a summary of record counts.
+  <img width="945" height="479" alt="Cuplikan layar 2026-12-07 222033" src="https://github.com/user-attachments/assets/443d2c87-5650-48b6-a48d-1fc28092b7b7" />   <img width="944" height="554" alt="Cuplikan layar 2026-12-07 222859" src="https://github.com/user-attachments/assets/39e915e1-d6f3-4124-b7c4-45f9b28a9599" />
+
+
 - **Responsive layout**: works on both desktop and mobile, with light and dark mode support.
 - **Local storage**: attendance data is saved in the browser's `localStorage`, so it persists after a page reload.
 
